@@ -1,0 +1,56 @@
+ESTÚDIO27 — site institucional
+
+ARQUIVO
+- index.html: site estático, responsivo e sem dependências de build.
+
+PORTFÓLIO AUDIOVISUAL
+- Os quatro vídeos VLOG DAYS do PDF estão integrados ao portfólio e abrem em player dentro do site.
+- As capas dos vídeos são carregadas das miniaturas públicas do YouTube.
+- O vídeo #01 também é usado como imagem de abertura; o vídeo #03 aparece na seção de bastidores.
+
+ACERVOS FOTOGRÁFICOS
+- Criativos e fotos: https://drive.google.com/drive/folders/1j32D0cyW33JIwxU82X_P3xLv0fkiGMag?usp=sharing
+- Fotos segunda casa: https://drive.google.com/drive/folders/1u8-3KOZL4Muyh097qfPUIQ_dnhqKPiB6
+- O HTML recebido nesta conversa não veio acompanhado das imagens originais nem da pasta assets. Por isso, o site apresenta chamadas visuais com links diretos para os dois acervos, sem fingir que as fotos foram incorporadas. Para exibir as fotografias dentro da galeria, baixe os arquivos dessas pastas e envie-os em ZIP.
+
+ANTES DE PUBLICAR
+1. Abra index.html em um editor de texto.
+2. No script, localize const WHATSAPP_NUMBER = ''.
+3. Informe o WhatsApp oficial em formato internacional, somente números (55 + DDD + número).
+4. Publique index.html em hospedagem de site estático.
+5. Confirme que os vídeos do YouTube e as pastas do Drive permitem acesso público.
+
+OBSERVAÇÕES
+- O formulário abre uma conversa preenchida no WhatsApp; não envia dados a um servidor nem armazena informações.
+- O Instagram utilizado no site é https://www.instagram.com/esstudio27/.
+- O site usa wordmark tipográfico; o PDF enviado não contém o arquivo do logo oficial.
+
+
+FORMULÁRIO E REDES SOCIAIS — ATUALIZAÇÃO
+- O formulário solicita nome e telefone/WhatsApp, além do serviço e mensagem.
+- Ao enviar, os dados são organizados numa mensagem para abrir no WhatsApp.
+- Configure WHATSAPP_NUMBER no index.html com país + DDD + número, somente dígitos (ex.: 5511999999999). Sem esse número, o formulário não consegue encaminhar a mensagem.
+- Instagram: https://www.instagram.com/esstudio27/
+
+Links atualizados no menu e nos acervos:
+- Criativos: https://drive.google.com/drive/folders/1jUNU-dOVLZ4Lo6OliAtayqSunqZZF5fg?usp=drive_link
+- Fotos: https://drive.google.com/drive/folders/17br0kHk73fNSo7rCFqpNVk5QesNIksGt?usp=sharing
+
+
+ATUALIZAÇÃO ATUAL (substitui as instruções anteriores de WHATSAPP_NUMBER)
+- WhatsApp: https://wa.me/message/QJLQF3RZCLCGD1
+- O formulário copia a mensagem; o cliente cola na conversa.
+- Portfólio com 7 vídeos; vlogs #03 e #04 removidos; nova foto de abertura. Troque os nomes provisórios (Vídeo 01 a 05) no index.html.
+
+FOTOS NO SITE
+- Carrossel e galeria usam a pasta fotos/. Publique a pasta junto com o index.html. Os links do Drive saíram.
+
+ORÇAMENTOS POR E-MAIL (substitui o envio do formulário pelo WhatsApp)
+- Destino: estudiio27@gmail.com, via FormSubmit.
+- Depois de publicar, envie um teste e clique no link de ativação que chega no e-mail.
+
+ORÇAMENTO PELO WHATSAPP (substitui o envio por e-mail)
+- Número: 5511939502625. O formulário abre o WhatsApp com a mensagem pronta.
+
+CONTATO
+- O formulário saiu. O botão "Fale conosco" abre o WhatsApp com "Olá, vim pelo site."
